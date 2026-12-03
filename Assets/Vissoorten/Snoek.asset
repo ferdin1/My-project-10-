@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5972bb7736dc4d44a1f2a4020c2b601, type: 3}
+  m_Name: Snoek
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: 0
+  itemName: Snoek
+  description: mooi visje kinky
+  icon: {fileID: 0}
+  holdItem: {fileID: 0}
+  maxDurability: 0
+  durability: 0
+  stackable: 0
+  maxStack: 1
+  amount: 1
+  itemPrefab: {fileID: 0}
+  hengelLengte: 2
+  werpAfstand: 5
+  hengelSterkte: 10
+  aasSoort: 0
+  aasEffectiviteit: 1
+  visSoort: 1
+  minimumGewicht: 0.1
+  maximumGewicht: 5.62
+  visZeldzaamheid: 1
+  verkoopPrijs: 15

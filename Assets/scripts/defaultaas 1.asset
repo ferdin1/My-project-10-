@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5972bb7736dc4d44a1f2a4020c2b601, type: 3}
+  m_Name: defaultaas 1
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: 4
+  itemName: Default aas
+  description: aa
+  icon: {fileID: 3595223059599332032, guid: 64e1df9a2b2858c26a160acca03f6ebb, type: 3}
+  holdItem: {fileID: 3595223059599332032, guid: 64e1df9a2b2858c26a160acca03f6ebb, type: 3}
+  maxDurability: 100
+  durability: 100
+  stackable: 1
+  maxStack: 53
+  amount: 35
+  itemPrefab: {fileID: 0}
+  hengelLengte: 0
+  werpAfstand: 0
+  hengelSterkte: 0
+  aasSoort: 0
+  aasEffectiviteit: 8.38
+  visSoort: 0
+  minimumGewicht: 0
+  maximumGewicht: 0
+  visZeldzaamheid: 0
+  verkoopPrijs: 15

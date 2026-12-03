@@ -11,20 +11,19 @@ public class PickUp : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Item"))
-        {
-            Pak pak = collision.gameObject.GetComponent<Pak>();
+        if (!collision.CompareTag("Item"))
+            return;
 
-            if (pak == null || pak.pickupData == null)
-            {
-                return;
-            }
+        Pak pak = collision.GetComponent<Pak>();
 
-            int itemID = pak.pickupData.id;
+        if (pak == null || pak.pickupData == null)
+            return;
 
-            Debug.Log("[PICKUP] Item ID: " + itemID);
+        int itemID = pak.pickupData.id;
 
-            inventory.sendtoinventory(itemID);
-        }
+        Debug.Log("[PICKUP] Item ID: " + itemID);
+
+        inventory.sendtoinventory(itemID);
     }
+    
 }

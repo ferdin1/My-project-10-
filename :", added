@@ -1,0 +1,445 @@
+                                                           |     8 [32m+[m
+ Assets/Square 1.prefab                                                                                           |  1206 [32m+++++++++++[m
+ Assets/Square 1.prefab.meta                                                                                      |     7 [32m+[m
+ Assets/Square.prefab                                                                                             |   480 [32m+++++[m
+ Assets/Square.prefab.meta                                                                                        |     7 [32m+[m
+ Assets/TextMesh Pro.meta                                                                                         |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras.meta                                                                       |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Fonts.meta                                                                 |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Anton OFL.txt                                                        |    93 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Anton OFL.txt.meta                                                   |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Anton.ttf                                                            |   Bin [31m0[m -> [32m42376[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Anton.ttf.meta                                                       |    19 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Bangers - OFL.txt                                                    |    93 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Bangers - OFL.txt.meta                                               |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Bangers.ttf                                                          |   Bin [31m0[m -> [32m39676[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Bangers.ttf.meta                                                     |    19 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Electronic Highway Sign.TTF                                          |   Bin [31m0[m -> [32m73060[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Electronic Highway Sign.TTF.meta                                     |    22 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Oswald-Bold - OFL.txt                                                |    92 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Oswald-Bold - OFL.txt.meta                                           |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Oswald-Bold.ttf                                                      |   Bin [31m0[m -> [32m53056[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Oswald-Bold.ttf.meta                                                 |    19 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Roboto-Bold - AFL.txt                                                |   202 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Roboto-Bold - AFL.txt.meta                                           |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Roboto-Bold - License.txt                                            |     3 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Roboto-Bold - License.txt.meta                                       |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Roboto-Bold.ttf                                                      |   Bin [31m0[m -> [32m170760[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Roboto-Bold.ttf.meta                                                 |    22 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Unity - OFL.txt                                                      |    92 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Unity - OFL.txt.meta                                                 |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Unity.ttf                                                            |   Bin [31m0[m -> [32m1644[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Fonts/Unity.ttf.meta                                                       |    21 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Materials.meta                                                             |     9 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Materials/Crate - Surface Shader Scene.mat                                 |    84 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Materials/Crate - Surface Shader Scene.mat.meta                            |     6 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Materials/Crate - URP.mat                                                  |   139 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Materials/Crate - URP.mat.meta                                             |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Materials/Ground - Logo Scene.mat                                          |   207 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Materials/Ground - Logo Scene.mat.meta                                     |     6 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Materials/Ground - Surface Shader Scene.mat                                |   112 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Materials/Ground - Surface Shader Scene.mat.meta                           |     6 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Materials/Ground - URP.mat                                                 |   174 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Materials/Ground - URP.mat.meta                                            |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Materials/Small Crate_diffuse.mat                                          |   127 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Materials/Small Crate_diffuse.mat.meta                                     |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Prefabs.meta                                                               |     9 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Prefabs/Text Popup.prefab                                                  |   280 [32m+++[m
+ Assets/TextMesh Pro/Examples & Extras/Prefabs/Text Popup.prefab.meta                                             |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Prefabs/TextMeshPro - Prefab 1.prefab                                      |   219 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Prefabs/TextMeshPro - Prefab 1.prefab.meta                                 |     6 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Prefabs/TextMeshPro - Prefab 2.prefab                                      |   219 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Prefabs/TextMeshPro - Prefab 2.prefab.meta                                 |     6 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources.meta                                                             |     9 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets.meta                                      |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets/Blue to Purple - Vertical.asset           |    17 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets/Blue to Purple - Vertical.asset.meta      |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets/Dark to Light Green - Vertical.asset      |    17 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets/Dark to Light Green - Vertical.asset.meta |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets/Light to Dark Green - Vertical.asset      |    17 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets/Light to Dark Green - Vertical.asset.meta |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets/Yellow to Orange - Vertical.asset         |    17 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Color Gradient Presets/Yellow to Orange - Vertical.asset.meta    |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials.meta                                           |     9 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF - Drop Shadow.mat                    |   104 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF - Drop Shadow.mat.meta               |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF - Outline.mat                        |   104 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF - Outline.mat.meta                   |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF - Sunny Days.mat                     |   104 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF - Sunny Days.mat.meta                |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF.asset                                |   302 [32m+++[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF.asset.meta                           |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF - Drop Shadow - 2 Pass.mat         |   112 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF - Drop Shadow - 2 Pass.mat.meta    |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF - Drop Shadow.mat                  |   110 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF - Drop Shadow.mat.meta             |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF - Outline.mat                      |   110 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF - Outline.mat.meta                 |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF Glow.mat                           |   113 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF Glow.mat.meta                      |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF Logo - URP.mat                     |   151 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF Logo - URP.mat.meta                |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF Logo.mat                           |   101 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF Logo.mat.meta                      |     6 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF.asset                              |   302 [32m+++[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF.asset.meta                         |     6 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Electronic Highway Sign SDF.asset              |   302 [32m+++[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Electronic Highway Sign SDF.asset.meta         |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/LiberationSans SDF - Metalic Green.mat         |   104 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/LiberationSans SDF - Metalic Green.mat.meta    |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/LiberationSans SDF - Overlay.mat               |    62 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/LiberationSans SDF - Overlay.mat.meta          |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/LiberationSans SDF - Soft Mask.mat             |   112 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/LiberationSans SDF - Soft Mask.mat.meta        |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Oswald Bold SDF.asset                          |   302 [32m+++[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Oswald Bold SDF.asset.meta                     |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF - Drop Shadow.mat              |   104 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF - Drop Shadow.mat.meta         |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF - HDRP Unlit.mat               |   191 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF - HDRP Unlit.mat.meta          |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF - Surface.mat                  |   107 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF - Surface.mat.meta             |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF - URP.mat                      |   157 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF - URP.mat.meta                 |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF.asset                          |   302 [32m+++[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF.asset.meta                     |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Unity SDF - HDRP LIT - Bloom.mat               |   200 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Unity SDF - HDRP LIT - Bloom.mat.meta          |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Unity SDF - HDRP LIT - Outline.mat             |   148 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Unity SDF - HDRP LIT - Outline.mat.meta        |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Unity SDF.asset                                |   389 [32m++++[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Unity SDF.asset.meta                           |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Sprite Assets.meta                                               |     9 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Sprite Assets/Default Sprite Asset.asset                         |   351 [32m++++[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Sprite Assets/Default Sprite Asset.asset.meta                    |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Sprite Assets/DropCap Numbers.asset                              |   406 [32m++++[m
+ Assets/TextMesh Pro/Examples & Extras/Resources/Sprite Assets/DropCap Numbers.asset.meta                         |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes.meta                                                                |     9 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/01-  Single Line TextMesh Pro.unity                                 |   380 [32m++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/01-  Single Line TextMesh Pro.unity.meta                            |    24 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/02 - Multi-line TextMesh Pro.unity                                  |   384 [32m++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/02 - Multi-line TextMesh Pro.unity.meta                             |    24 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/03 - Line Justification.unity                                       |   896 [32m++++++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/03 - Line Justification.unity.meta                                  |    24 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/04 - Word Wrapping.unity                                            |   379 [32m++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/04 - Word Wrapping.unity.meta                                       |    24 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/05 - Style Tags.unity                                               |  1017 [32m+++++++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/05 - Style Tags.unity.meta                                          |    24 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/06 - Extra Rich Text Examples.unity                                 |   677 [32m++++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/06 - Extra Rich Text Examples.unity.meta                            |     6 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/07 - Superscript & Subscript Example.unity                          |   383 [32m++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/07 - Superscript & Subscript Example.unity.meta                     |    24 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/08 - Improved Text Alignment.unity                                  |   544 [32m+++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/08 - Improved Text Alignment.unity.meta                             |     6 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/09 - Margin Tag Example.unity                                       |   945 [32m+++++++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/09 - Margin Tag Example.unity.meta                                  |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/10 - Bullets & Numbered List Example.unity                          |   665 [32m++++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/10 - Bullets & Numbered List Example.unity.meta                     |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/11 - The Style Tag.unity                                            |   554 [32m+++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/11 - The Style Tag.unity.meta                                       |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/12 - Link Example.unity                                             |   779 [32m+++++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/12 - Link Example.unity.meta                                        |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/12a - Text Interactions.unity                                       |   807 [32m+++++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/12a - Text Interactions.unity.meta                                  |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/13 - Soft Hyphenation.unity                                         |   507 [32m+++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/13 - Soft Hyphenation.unity.meta                                    |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/14 - Multi Font & Sprites.unity                                     |   544 [32m+++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/14 - Multi Font & Sprites.unity.meta                                |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/15 - Inline Graphics & Sprites.unity                                |   595 [32m++++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/15 - Inline Graphics & Sprites.unity.meta                           |     6 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/16 - Linked text overflow mode example.unity                        |  1063 [32m++++++++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/16 - Linked text overflow mode example.unity.meta                   |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/17 - Old Computer Terminal.unity                                    |   691 [32m++++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/17 - Old Computer Terminal.unity.meta                               |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/18 - ScrollRect & Masking & Layout.unity                            |  9490 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/18 - ScrollRect & Masking & Layout.unity.meta                       |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/19 - Masking Texture & Soft Mask.unity                              |   604 [32m++++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/19 - Masking Texture & Soft Mask.unity.meta                         |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/20 - Input Field with Scrollbar.unity                               |  2242 [32m++++++++++++++++++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/20 - Input Field with Scrollbar.unity.meta                          |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/21 - Script Example.unity                                           |   239 [32m+++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/21 - Script Example.unity.meta                                      |    24 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/22 - Basic Scripting Example.unity                                  |   447 [32m++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/22 - Basic Scripting Example.unity.meta                             |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/23 - Animating Vertex Attributes.unity                              |   520 [32m+++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/23 - Animating Vertex Attributes.unity.meta                         |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/24 - Surface Shader Example URP.unity                               |  3160 [32m++++++++++++++++++++++++++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/24 - Surface Shader Example URP.unity.meta                          |    24 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/24 - Surface Shader Example.unity                                   |  2687 [32m++++++++++++++++++++++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/24 - Surface Shader Example.unity.meta                              |    24 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/25 - Sunny Days Example.unity                                       |   615 [32m++++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/25 - Sunny Days Example.unity.meta                                  |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/26 - Dropdown Placeholder Example.unity                             |  3418 [32m++++++++++++++++++++++++++++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/26 - Dropdown Placeholder Example.unity.meta                        |     7 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/27 - Double Pass Shader Example.unity                               |   550 [32m+++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/27 - Double Pass Shader Example.unity.meta                          |     7 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/28 - HDRP Shader Example.meta                                       |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/28 - HDRP Shader Example.unity                                      |  2262 [32m++++++++++++++++++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/28 - HDRP Shader Example.unity.meta                                 |     7 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/28 - HDRP Shader Example/Sky and Fog Volume Profile.asset           |    60 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/28 - HDRP Shader Example/Sky and Fog Volume Profile.asset.meta      |     8 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/Benchmark (Floating Text).unity                                     |   429 [32m++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scenes/Benchmark (Floating Text).unity.meta                                |    24 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts.meta                                                               |     9 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01.cs                                                     |   128 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01.cs.meta                                                |    10 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01_UGUI.cs                                                |   135 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01_UGUI.cs.meta                                           |    10 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark02.cs                                                     |    97 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark02.cs.meta                                                |    11 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark03.cs                                                     |    92 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark03.cs.meta                                                |    11 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark04.cs                                                     |    85 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark04.cs.meta                                                |    11 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/CameraController.cs                                                |   292 [32m+++[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/CameraController.cs.meta                                           |    10 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/ChatController.cs                                                  |    51 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/ChatController.cs.meta                                             |    12 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/DropdownSample.cs                                                  |    19 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/DropdownSample.cs.meta                                             |    11 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/EnvMapAnimator.cs                                                  |    35 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/EnvMapAnimator.cs.meta                                             |    12 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/ObjectSpin.cs                                                      |    67 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/ObjectSpin.cs.meta                                                 |    10 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/ShaderPropAnimator.cs                                              |    51 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/ShaderPropAnimator.cs.meta                                         |    10 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/SimpleScript.cs                                                    |    58 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/SimpleScript.cs.meta                                               |    10 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/SkewTextExample.cs                                                 |   158 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/SkewTextExample.cs.meta                                            |    12 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_DigitValidator.cs                                              |    27 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_DigitValidator.cs.meta                                         |    12 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_ExampleScript_01.cs                                            |    64 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_ExampleScript_01.cs.meta                                       |    12 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_FrameRateCounter.cs                                            |   134 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_FrameRateCounter.cs.meta                                       |    10 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_PhoneNumberValidator.cs                                        |   105 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_PhoneNumberValidator.cs.meta                                   |    12 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextEventCheck.cs                                              |    73 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextEventCheck.cs.meta                                         |    12 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextEventHandler.cs                                            |   263 [32m+++[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextEventHandler.cs.meta                                       |    12 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextInfoDebugTool.cs                                           |   652 [32m++++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextInfoDebugTool.cs.meta                                      |    12 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextSelector_A.cs                                              |   157 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextSelector_A.cs.meta                                         |    12 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextSelector_B.cs                                              |   547 [32m+++++[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextSelector_B.cs.meta                                         |    14 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_UiFrameRateCounter.cs                                          |   125 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_UiFrameRateCounter.cs.meta                                     |    12 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMPro_InstructionOverlay.cs                                        |    84 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TMPro_InstructionOverlay.cs.meta                                   |    10 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TeleType.cs                                                        |    83 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TeleType.cs.meta                                                   |    10 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TextConsoleSimulator.cs                                            |   121 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TextConsoleSimulator.cs.meta                                       |    12 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TextMeshProFloatingText.cs                                         |   223 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TextMeshProFloatingText.cs.meta                                    |    11 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TextMeshSpawner.cs                                                 |    79 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/TextMeshSpawner.cs.meta                                            |    11 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/VertexColorCycler.cs                                               |    84 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/VertexColorCycler.cs.meta                                          |    12 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/VertexJitter.cs                                                    |   175 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/VertexJitter.cs.meta                                               |    12 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/VertexShakeA.cs                                                    |   161 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/VertexShakeA.cs.meta                                               |    12 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/VertexShakeB.cs                                                    |   185 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/VertexShakeB.cs.meta                                               |    12 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/VertexZoom.cs                                                      |   192 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/VertexZoom.cs.meta                                                 |    12 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/WarpTextExample.cs                                                 |   144 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Scripts/WarpTextExample.cs.meta                                            |    12 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Sprites.meta                                                               |     9 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Sprites/Default Sprites.png                                                |   Bin [31m0[m -> [32m178491[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Sprites/Default Sprites.png.meta                                           |   437 [32m++++[m
+ Assets/TextMesh Pro/Examples & Extras/Sprites/DropCap Numbers.psd                                                |   Bin [31m0[m -> [32m482546[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Sprites/DropCap Numbers.psd.meta                                           |   166 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Textures.meta                                                              |     9 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Textures/Brushed Metal 3.jpg                                               |   Bin [31m0[m -> [32m28175[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Textures/Brushed Metal 3.jpg.meta                                          |    53 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Textures/Floor Cement.jpg                                                  |   Bin [31m0[m -> [32m71537[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Textures/Floor Cement.jpg.meta                                             |    53 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Textures/Floor Tiles 1 - diffuse.jpg                                       |   Bin [31m0[m -> [32m155648[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Textures/Floor Tiles 1 - diffuse.jpg.meta                                  |    53 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Textures/Fruit Jelly (B&W).jpg                                             |   Bin [31m0[m -> [32m150089[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Textures/Fruit Jelly (B&W).jpg.meta                                        |    53 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Textures/Gradient Diagonal (Color).jpg                                     |   Bin [31m0[m -> [32m11688[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Textures/Gradient Diagonal (Color).jpg.meta                                |    57 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Textures/Gradient Horizontal (Color).jpg                                   |   Bin [31m0[m -> [32m11341[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Textures/Gradient Horizontal (Color).jpg.meta                              |    53 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Textures/Gradient Vertical (Color).jpg                                     |   Bin [31m0[m -> [32m11336[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Textures/Gradient Vertical (Color).jpg.meta                                |    53 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Textures/Mask Zig-n-Zag.psd                                                |   Bin [31m0[m -> [32m38488[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Textures/Mask Zig-n-Zag.psd.meta                                           |    56 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Textures/Small Crate_diffuse.jpg                                           |   Bin [31m0[m -> [32m95326[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Textures/Small Crate_diffuse.jpg.meta                                      |   132 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Textures/Small Crate_normal.jpg                                            |   Bin [31m0[m -> [32m126976[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Textures/Small Crate_normal.jpg.meta                                       |   132 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Textures/Sunny Days - Seamless.jpg                                         |   Bin [31m0[m -> [32m273488[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Textures/Sunny Days - Seamless.jpg.meta                                    |   132 [32m++[m
+ Assets/TextMesh Pro/Examples & Extras/Textures/Text Overflow - Linked Text Image 1.png                           |   Bin [31m0[m -> [32m26169[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Textures/Text Overflow - Linked Text Image 1.png.meta                      |    59 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Textures/Text Overflow - Linked Text UI Screenshot.png                     |   Bin [31m0[m -> [32m49290[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Textures/Text Overflow - Linked Text UI Screenshot.png.meta                |    59 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Textures/Wipe Pattern - Circle.psd                                         |   Bin [31m0[m -> [32m32696[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Textures/Wipe Pattern - Circle.psd.meta                                    |    59 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Textures/Wipe Pattern - Diagonal.psd                                       |   Bin [31m0[m -> [32m33064[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Textures/Wipe Pattern - Diagonal.psd.meta                                  |    58 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Textures/Wipe Pattern - Radial Double.psd                                  |   Bin [31m0[m -> [32m33155[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Textures/Wipe Pattern - Radial Double.psd.meta                             |    58 [32m+[m
+ Assets/TextMesh Pro/Examples & Extras/Textures/Wipe Pattern - Radial Quad.psd                                    |   Bin [31m0[m -> [32m34433[m bytes
+ Assets/TextMesh Pro/Examples & Extras/Textures/Wipe Pattern - Radial Quad.psd.meta                               |    59 [32m+[m
+ Assets/TextMesh Pro/Fonts.meta                                                                                   |     8 [32m+[m
+ Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt                                                               |    46 [32m+[m
+ Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt.meta                                                          |     8 [32m+[m
+ Assets/TextMesh Pro/Fonts/LiberationSans.ttf                                                                     |   Bin [31m0[m -> [32m350200[m bytes
+ Assets/TextMesh Pro/Fonts/LiberationSans.ttf.meta                                                                |    19 [32m+[m
+ Assets/TextMesh Pro/Resources.meta                                                                               |     8 [32m+[m
+ Assets/TextMesh Pro/Resources/Fonts & Materials.meta                                                             |     9 [32m+[m
+ Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat                             |   106 [32m+[m
+ Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat.meta                        |     8 [32m+[m
+ Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset                              |   348 [32m+++[m
+ Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset.meta                         |     8 [32m+[m
+ Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat                                 |   104 [32m+[m
+ Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat.meta                            |     8 [32m+[m
+ Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset                                         |  8096 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset.meta                                    |     8 [32m+[m
+ Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt                                              |     1 [32m+[m
+ Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt.meta                                         |     8 [32m+[m
+ Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt                                                |     1 [32m+[m
+ Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt.meta                                           |     8 [32m+[m
+ Assets/TextMesh Pro/Resources/Style Sheets.meta                                                                  |     9 [32m+[m
+ Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset                                             |    81 [32m+[m
+ Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset.meta                                        |     8 [32m+[m
+ Assets/TextMesh Pro/Resources/TMP Settings.asset                                                                 |    52 [32m+[m
+ Assets/TextMesh Pro/Resources/TMP Settings.asset.meta                                                            |     8 [32m+[m
+ Assets/TextMesh Pro/Shaders.meta                                                                                 |     8 [32m+[m
+ Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl                                                                    |   178 [32m++[m
+ Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl.meta                                                               |    10 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader                                                       |   145 [32m++[m
+ Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader.meta                                                  |     9 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader                                                             |   155 [32m++[m
+ Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader.meta                                                        |     9 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader                                                                    |   145 [32m++[m
+ Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader.meta                                                               |     9 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader                                                               |   326 [32m+++[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader.meta                                                          |     9 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader                                                                   |   321 [32m+++[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader.meta                                                              |     9 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph                                                         | 12074 [32m+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph.meta                                                    |    10 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph                                                       | 11759 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph.meta                                                  |    10 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader                                                        |   258 [32m+++[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader.meta                                                   |     9 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader                                                        |   252 [32m+++[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader.meta                                                   |     9 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader                                                            |   106 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader.meta                                                       |     9 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader                                                         |   389 [32m++++[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader.meta                                                    |     9 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader                                                                |   250 [32m+++[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader.meta                                                           |     9 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader                                                        |   139 [32m++[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader.meta                                                   |     9 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader                                                               |   159 [32m++[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader.meta                                                          |     9 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph                                                          | 11932 [32m+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph.meta                                                     |    10 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph                                                        | 11629 [32m+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph.meta                                                   |    10 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF.shader                                                                       |   326 [32m+++[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF.shader.meta                                                                  |     9 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_Sprite.shader                                                                    |   131 [32m++[m
+ Assets/TextMesh Pro/Shaders/TMP_Sprite.shader.meta                                                               |     9 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMPro.cginc                                                                          |    84 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMPro.cginc.meta                                                                     |     9 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc                                                                   |   165 [32m++[m
+ Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc.meta                                                              |     9 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc                                                               |    80 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc.meta                                                          |     9 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc                                                                  |    99 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc.meta                                                             |     9 [32m+[m
+ Assets/UniversalRenderPipelineGlobalSettings.asset                                                               |   449 [32m++++[m
+ Assets/UniversalRenderPipelineGlobalSettings.asset.meta                                                          |     8 [32m+[m
+ Assets/UserChoices.choices                                                                                       |    36 [32m+[m
+ Assets/UserChoices.choices.meta                                                                                  |     7 [32m+[m
+ Assets/_Recovery.meta                                                                                            |     8 [32m+[m
+ Assets/_Recovery/0 (1).unity                                                                                     |   589 [32m++++++[m
+ Assets/_Recovery/0 (1).unity.meta                                                                                |     7 [32m+[m
+ Assets/_Recovery/0.unity                                                                                         |  6892 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ Assets/_Recovery/0.unity.meta                                                                                    |     7 [32m+[m
+ Assets/hengel.png                                                                                                |   Bin [31m0[m -> [32m529[m bytes
+ Assets/hengel.png.meta                                                                                           |   143 [32m++[m
+ Assets/scripts.meta                                                                                              |     8 [32m+[m
+ Assets/scripts/BuildingItem.cs                                                                                   |    55 [32m+[m
+ Assets/scripts/BuildingItem.cs.meta                                                                              |     2 [32m+[m
+ Assets/scripts/GameNetworkManager.cs                                                                             |   251 [32m+++[m
+ Assets/scripts/GameNetworkManager.cs.meta                                                                        |     2 [32m+[m
+ Assets/scripts/InventorySlotUI.cs                                                                                |    73 [32m+[m
+ Assets/scripts/InventorySlotUI.cs.meta                                                                           |     2 [32m+[m
+ Assets/scripts/InventoryUI.cs                                                                                    |   128 [32m++[m
+ Assets/scripts/InventoryUI.cs.meta                                                                               |     2 [32m+[m
+ Assets/scripts/ItemBase.cs                                                                                       |    88 [32m+[m
+ Assets/scripts/ItemBase.cs.meta                                                                                  |     2 [32m+[m
+ Assets/scripts/ItemData.cs                                                                                       |    48 [32m+[m
+ Assets/scripts/ItemData.cs.meta                                                                                  |     2 [32m+[m
+ Assets/scripts/ItemDatabase.cs                                                                                   |    61 [32m+[m
+ Assets/scripts/ItemDatabase.cs.meta                                                                              |     2 [32m+[m
+ Assets/scripts/ItemInstance.cs                                                                                   |    64 [32m+[m
+ Assets/scripts/ItemInstance.cs.meta                                                                              |     2 [32m+[m
+ Assets/scripts/ItemPlaceholder.cs                                                                                |   165 [32m++[m
+ Assets/scripts/ItemPlaceholder.cs.meta                                                                           |     2 [32m+[m
+ Assets/scripts/SteamLobbyUI.cs                                                                                   |   288 [32m+++[m
+ Assets/scripts/SteamLobbyUI.cs.meta                                                                              |     2 [32m+[m
+ Assets/scripts/SteamManager.cs                                                                                   |    75 [32m+[m
+ Assets/scripts/SteamManager.cs.meta                                                                              |     2 [32m+[m
+ Assets/scripts/SwordItem.cs                                                                                      |    59 [32m+[m
+ Assets/scripts/SwordItem.cs.meta                                                                                 |     2 [32m+[m
+ Assets/scripts/WorldManager.cs                                                                                   |    66 [32m+[m
+ Assets/scripts/WorldManager.cs.meta                                                                              |     2 [32m+[m
+ Assets/scripts/inventory.cs                                                                                      |   214 [32m++[m
+ Assets/scripts/inventory.cs.meta                                                                                 |     2 [32m+[m
+ Assets/scripts/oppak.cs                                                                                          |    63 [32m+[m
+ Assets/scripts/oppak.cs.meta                                                                                     |     2 [32m+[m
+ Assets/scripts/playerchatsystem.cs                                                                               |   129 [32m++[m
+ Assets/scripts/playerchatsystem.cs.meta                                                                          |     2 [32m+[m
+ Assets/scripts/playerovement.cs                                                                                  |    73 [32m+[m
+ Assets/scripts/playerovement.cs.meta                                                                             |     2 [32m+[m
+ Packages/manifest.json                                                                                           |    65 [32m+[m
+ Packages/packages-lock.json                                                                                      |   752 [32m+++++++[m
+ ProjectSettings/AudioManager.asset                                                                               |    19 [32m+[m
+ ProjectSettings/ClusterInputManager.asset                                                                        |     6 [32m+[m
+ ProjectSettings/DynamicsManager.asset                                                                            |    36 [32m+[m
+ ProjectSettings/EditorBuildSettings.asset                                                                        |    15 [32m+[m
+ ProjectSettings/EditorSettings.asset                                                                             |    52 [32m+[m
+ ProjectSettings/GraphicsSettings.asset                                                                           |    69 [32m+[m
+ ProjectSettings/InputManager.asset                                                                               |   487 [32m+++++[m
+ ProjectSettings/MemorySettings.asset                                                                             |    35 [32m+[m
+ ProjectSettings/MultiplayerManager.asset                                                                         |    11 [32m+[m
+ ProjectSettings/NavMeshAreas.asset                                                                               |    91 [32m+[m
+ ProjectSettings/NetworkManager.asset                                                                             |     8 [32m+[m
+ ProjectSettings/PackageManagerSettings.asset                                                                     |    42 [32m+[m
+ ProjectSettings/Packages/com.unity.dedicated-server/ContentSelectionSettings.asset                               |    22 [32m+[m
+ ProjectSettings/Packages/com.unity.dedicated-server/MultiplayerRolesSettings.asset                               |    17 [32m+[m
+ ProjectSettings/Packages/com.unity.multiplayer.tools/CustomColorSettings.asset                                   |    17 [32m+[m
+ ProjectSettings/Packages/com.unity.services.vivox/Settings.json                                                  |    26 [32m+[m
+ ProjectSettings/Physics2DSettings.asset                                                                          |    56 [32m+[m
+ ProjectSettings/PresetManager.asset                                                                              |     7 [32m+[m
+ ProjectSettings/ProjectAuditorSettings.asset                                                                     |    53 [32m+[m
+ ProjectSettings/ProjectSettings.asset                                                                            |   702 [32m+++++++[m
+ ProjectSettings/ProjectVersion.txt                                                                               |     2 [32m+[m
+ ProjectSettings/QualitySettings.asset                                                                            |   336 [32m+++[m
+ ProjectSettings/SceneTemplateSettings.json                                                                       |   121 [32m++[m
+ ProjectSettings/ShaderGraphSettings.asset                                                                        |    19 [32m+[m
+ ProjectSettings/TagManager.asset                                                                                 |    43 [32m+[m
+ ProjectSettings/TimeManager.asset                                                                                |     9 [32m+[m
+ ProjectSettings/TimelineSettings.asset                                                                           |    16 [32m+[m
+ ProjectSettings/URPProjectSettings.asset                                                                         |    16 [32m+[m
+ ProjectSettings/UnityConnectSettings.asset                                                                       |    40 [32m+[m
+ ProjectSettings/VFXManager.asset                                                                                 |    12 [32m+[m
+ ProjectSettings/VersionControlSettings.asset                                                                     |     7 [32m+[m
+ ProjectSettings/VirtualProjectsConfig.json                                                                       |     4 [32m+[m
+ ProjectSettings/XRSettings.asset                                                                                 |    10 [32m+[m
+ steam_appid.txt.txt                                                                                              |     1 [32m+[m
+ 513 files changed, 134555 insertions(+)

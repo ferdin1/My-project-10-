@@ -11,5 +11,20 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Recovery/0.unity
     guid: 5abe81fb2af5b34468b726971b04400d
+  - enabled: 1
+    path: Assets/_Recovery/0 (20).unity
+    guid: ad2983a72d315a4678481e998e57a539
+  - enabled: 1
+    path: Assets/_Recovery/0 (22).unity
+    guid: ea103e624d801ec6187c29b8e3d38c06
+  - enabled: 1
+    path: Assets/_Recovery/0 (26).unity
+    guid: e10d4771164df8ca6b692bbd2e16532e
+  - enabled: 1
+    path: Assets/_Recovery/0 (29).unity
+    guid: 66439366b6f8845e0bf50664680de792
+  - enabled: 1
+    path: Assets/_Recovery/0 (33).unity
+    guid: 17122415643638f9b964504faee4c964
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
