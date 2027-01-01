@@ -15,6 +15,7 @@ MonoBehaviour:
   id: 0
   itemName: Snoek
   description: mooi visje kinky
+  type: 1
   icon: {fileID: 0}
   holdItem: {fileID: 0}
   maxDurability: 0
@@ -23,6 +24,8 @@ MonoBehaviour:
   maxStack: 1
   amount: 1
   itemPrefab: {fileID: 0}
+  plaatsbaar: 0
+  geplaatstPrefab: {fileID: 0}
   hengelLengte: 2
   werpAfstand: 5
   hengelSterkte: 10

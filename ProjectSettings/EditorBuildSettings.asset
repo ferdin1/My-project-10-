@@ -26,5 +26,35 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Recovery/0 (33).unity
     guid: 17122415643638f9b964504faee4c964
+  - enabled: 1
+    path: Assets/_Recovery/0 (39).unity
+    guid: 31ddc00a59e8c6a5091376c34c317275
+  - enabled: 1
+    path: Assets/_Recovery/0 (40).unity
+    guid: fc7326760cab502bebc53c90b715bfbc
+  - enabled: 1
+    path: Assets/_Recovery/0 (41).unity
+    guid: 8b5b98a0a028684b99800a9cca395adb
+  - enabled: 1
+    path: Assets/_Recovery/0 (42).unity
+    guid: 0e4dad043633497e89a1bf6b9db74945
+  - enabled: 1
+    path: Assets/_Recovery/0 (43).unity
+    guid: 14e6b73099f871d918e0c64310533445
+  - enabled: 1
+    path: Assets/_Recovery/0 (44).unity
+    guid: 82339a3ea4ae0a22680a54af40ab5924
+  - enabled: 1
+    path: Assets/_Recovery/0 (45).unity
+    guid: 053d4a45e5cb9ca1da1fe65a6d00993a
+  - enabled: 1
+    path: Assets/_Recovery/0 (46).unity
+    guid: 7fc261ff5255561c78ad8720d35e0c31
+  - enabled: 1
+    path: Assets/_Recovery/0 (47).unity
+    guid: dde6e28ea5c2ab735aa9460827be8afe
+  - enabled: 1
+    path: Assets/_Recovery/0 (48).unity
+    guid: 3e6f8d8ded1fc5027821a6dda16e06c3
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

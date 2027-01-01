@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5972bb7736dc4d44a1f2a4020c2b601, type: 3}
+  m_Name: Wooden_Axe
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: 5
+  itemName: Wooden axe
+  description: 
+  icon: {fileID: 0}
+  holdItem: {fileID: 0}
+  maxDurability: 20
+  durability: 20
+  stackable: 0
+  maxStack: 1
+  amount: 1
+  itemPrefab: {fileID: 3502979491065469155, guid: cb330d101bd2f1555a5c71c3992fdde5, type: 3}
+  plaatsbaar: 0
+  geplaatstPrefab: {fileID: 0}
+  hengelLengte: 2
+  werpAfstand: 5
+  hengelSterkte: 10
+  aasSoort: 0
+  aasEffectiviteit: 0
+  visSoort: 0
+  minimumGewicht: 0
+  maximumGewicht: 5
+  visZeldzaamheid: 0
+  verkoopPrijs: 10

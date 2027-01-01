@@ -144,6 +144,7 @@ MonoBehaviour:
   dobberPrefabs:
   - {fileID: 6931546207442362800, guid: 7ab4dd670854a62e8af61bdc1dc62bc3, type: 3}
   gekozenDobber: 0
+  klikRadius: 8
 --- !u!1 &4915869894046420558
 GameObject:
   m_ObjectHideFlags: 0
@@ -156,6 +157,7 @@ GameObject:
   - component: {fileID: 8416713991593136865}
   - component: {fileID: -5291715188754714723}
   - component: {fileID: 7054510652550822520}
+  - component: {fileID: -1548826038093292615}
   m_Layer: 6
   m_Name: zwaard
   m_TagString: Untagged
@@ -250,6 +252,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 13f72c73cf2caaae78e5bb7cea2909c0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  plaatsKey: 324
+  reach: 1
+  probeRadius: 0.3
+  debugPlaatsen: 1
 --- !u!114 &7054510652550822520
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -262,6 +268,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7da778a04b8ed74c0b4a4ecb04525001, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  plaatsKey: 324
+  reach: 1
+  probeRadius: 0.3
+  debugPlaatsen: 1
   beweging: 0
   dichtbijWater: 0
   waterClick: {fileID: 7267535001318357651}
@@ -272,3 +282,16 @@ MonoBehaviour:
   waterChild: {fileID: 1386078710024500114}
   bewegingsDrempel: 0.05
   wachtTijd: 0.15
+--- !u!114 &-1548826038093292615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4915869894046420558}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76796076157d23431b142a36fb8c031f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Reflectie
+  unlit: {fileID: 2100000, guid: 88bcab89ad247e275989c7f4cb010d76, type: 2}
